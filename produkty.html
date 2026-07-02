@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Produkty - Maria Domasat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header class="header">
+  <a href="index.html" class="logo">
+    <strong>Maria Domasat</strong>
+    <span>Maness Design</span>
+  </a>
+
+  <button class="menu-btn" id="menuBtn" type="button" aria-controls="nav" aria-expanded="false">MENU</button>
+
+  <nav class="nav" id="nav" aria-label="Główna nawigacja">
+    <a href="index.html">Start</a>
+    <a href="projekty.html">Projekty</a>
+    <a href="produkty.html">Produkty</a>
+    <a href="oferta.html">Oferta</a>
+    <a href="kontakt.html">Kontakt</a>
+    <a href="login.html">Panel klienta</a>
+    <a href="privacy.html">Privacy</a>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero catalog-hero grid-12">
+    <div class="page-copy reveal">
+      <p class="label">Produkty</p>
+      <h1>Personalizowane projekty</h1>
+      <p>Wybierz gotowy kierunek, a ja dopasuję treść, kolorystykę i format do Twojej historii, okazji albo marki.</p>
+    </div>
+    <aside class="page-note reveal">
+      <span>Jak to działa?</span>
+      <p>Każda karta prowadzi do pełnego opisu zakresu i procesu realizacji.</p>
+      <a href="kontakt.html">Masz inne potrzeby? Napisz ↗</a>
+    </aside>
+  </section>
+
+  <section class="section grid-12">
+    <div class="section-head reveal">
+      <p class="label">Wybierz kierunek</p>
+      <h2>Produkty dopasowane do Ciebie</h2>
+      <p>Kliknij kartę, żeby zobaczyć szczegóły, możliwy zakres i sposób realizacji.</p>
+    </div>
+    <div class="filters reveal">
+      <button class="filter active" type="button" data-product-filter="all" aria-pressed="true">Wszystko</button>
+      <button class="filter" type="button" data-product-filter="illustration" aria-pressed="false">Ilustracje</button>
+      <button class="filter" type="button" data-product-filter="print" aria-pressed="false">Druk</button>
+      <button class="filter" type="button" data-product-filter="branding" aria-pressed="false">Branding</button>
+    </div>
+
+    <div class="product-grid" id="productsList" aria-live="polite"></div>
+  </section>
+</main>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="Wróć na górę">↑</button>
+<footer>© 2026 Maria Domasat / Maness Design</footer>
+<script src="script.js"></script>
+</body>
+</html>

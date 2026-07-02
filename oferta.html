@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oferta - Maria Domasat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header class="header">
+  <a href="index.html" class="logo">
+    <strong>Maria Domasat</strong>
+    <span>Maness Design</span>
+  </a>
+
+  <button class="menu-btn" id="menuBtn" type="button" aria-controls="nav" aria-expanded="false">MENU</button>
+
+  <nav class="nav" id="nav" aria-label="Główna nawigacja">
+    <a href="index.html">Start</a>
+    <a href="projekty.html">Projekty</a>
+    <a href="produkty.html">Produkty</a>
+    <a href="oferta.html">Oferta</a>
+    <a href="kontakt.html">Kontakt</a>
+    <a href="login.html">Panel klienta</a>
+    <a href="privacy.html">Privacy</a>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero catalog-hero grid-12">
+    <div class="page-copy reveal">
+      <p class="label">Oferta</p>
+      <h1>Usługi projektowe</h1>
+      <p>Od identyfikacji wizualnej po ilustrację i publikacje — wybierz obszar, którego potrzebuje Twój projekt.</p>
+    </div>
+    <aside class="page-note reveal">
+      <span>Współpraca</span>
+      <p>Zakres każdej usługi dopasowuję do celu, odbiorców i materiałów, które już masz.</p>
+      <a href="kontakt.html">Opowiedz mi o projekcie ↗</a>
+    </aside>
+  </section>
+
+  <section class="section grid-12">
+    <div class="section-head reveal">
+      <p class="label">Zakres współpracy</p>
+      <h2>W czym mogę pomóc?</h2>
+      <p>Każda usługa ma osobną stronę z opisem zakresu, procesu i przykładową realizacją.</p>
+    </div>
+    <div class="filters reveal">
+      <button class="filter active" type="button" data-filter="all" aria-pressed="true">Wszystko</button>
+      <button class="filter" type="button" data-filter="branding" aria-pressed="false">Branding</button>
+      <button class="filter" type="button" data-filter="print" aria-pressed="false">Druk</button>
+      <button class="filter" type="button" data-filter="layout" aria-pressed="false">Layout</button>
+      <button class="filter" type="button" data-filter="illustration" aria-pressed="false">Ilustracje</button>
+    </div>
+
+    <div class="offer-grid" id="offerList" aria-live="polite"></div>
+  </section>
+</main>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="Wróć na górę">↑</button>
+<footer>© 2026 Maria Domasat / Maness Design</footer>
+<script src="script.js"></script>
+</body>
+</html>
